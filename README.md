@@ -1,16 +1,16 @@
 # Photos for Wizard (Immich)
 
-Your own Google Photos replacement on your [Wizard](https://github.com/humanitylabs-org/wizard-os): [Immich](https://immich.app) v3.4.1, unmodified and pinned by digest, with a small Wizard front.
+Your own Google Photos replacement on your [Wizard](https://github.com/humanitylabs-org/wizard-os): [Immich](https://immich.app) v4.0.1, unmodified and pinned by digest, with a small Wizard front.
 
 | Service | Image | What it is |
 |---|---|---|
 | `photos` (main) | `python:3.12-alpine@sha256:1b66…` | Wizard front: page at `/photos/`, agent tools at `/mcp`, passes everything else unchanged to Immich |
-| `photos-server` | `ghcr.io/immich-app/immich-server:v3.4.1@sha256:7c48…` | Immich server and web app |
-| `photos-ml` | `ghcr.io/immich-app/immich-machine-learning:v3.4.1@sha256:8ade…` | Faces and smart search (CPU) |
-| `photos-db` | `ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf6…` | Postgres + VectorChord (as pinned by Immich) |
-| `photos-redis` | `docker.io/valkey/valkey:9@sha256:4186…` | Valkey (as pinned by Immich) |
+| `photos-server` | `ghcr.io/immich-app/immich-server:v4.0.1@sha256:f775…` | Immich server and web app |
+| `photos-ml` | `ghcr.io/immich-app/immich-machine-learning:v4.0.1@sha256:0d8d…` | Faces and smart search (CPU) |
+| `photos-db` | `ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf6…` | Postgres 14 + VectorChord (still supported by Immich v4) |
+| `photos-redis` | `docker.io/valkey/valkey:9@sha256:4186…` | Valkey 9 |
 
-Images and environment follow Immich's own [v3.4.1 docker-compose.yml](https://github.com/immich-app/immich/releases/download/v3.4.1/docker-compose.yml). Differences: the database password is random per box (made on first start into a private volume and read through Immich's documented `DB_PASSWORD_FILE`), resource limits, named volumes, and the library under the owner's Files (`Photos/Library`).
+Images and environment follow Immich's own [v4.0.1 docker-compose.yml](https://github.com/immich-app/immich/releases/download/v4.0.1/docker-compose.yml). Differences: the database password is random per box (made on first start into a private volume and read through Immich's documented `DB_PASSWORD_FILE`), resource limits, named volumes, and the library under the owner's Files (`Photos/Library`).
 
 ## Owner flow
 1. Open Photos in Wizard. It is already your library: there is no sign-in (see below).

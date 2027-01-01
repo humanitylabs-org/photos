@@ -1,6 +1,6 @@
 # Source and license notice
 
-- **Immich** (https://github.com/immich-app/immich), © Immich contributors, AGPL-3.0. Used unmodified from its official, digest-pinned images (`immich-server`, `immich-machine-learning`, `postgres` with VectorChord) at release v3.4.1. Service layout follows Immich's release `docker-compose.yml`. Immich's API is called only through its documented REST endpoints (https://api.immich.app).
+- **Immich** (https://github.com/immich-app/immich), © Immich contributors, AGPL-3.0. Used unmodified from its official, digest-pinned images (`immich-server`, `immich-machine-learning`, `postgres` with VectorChord) at release v4.0.1. Service layout follows Immich's release `docker-compose.yml`. Immich's API is called only through its documented REST endpoints (https://api.immich.app).
 - **Valkey** (https://valkey.io), BSD-3-Clause, official image as pinned by Immich.
 - **immich-go** (https://github.com/simulot/immich-go), © simulot and contributors, AGPL-3.0. Release v0.32.0 is downloaded unmodified on the owner's first import and checked against the release's published SHA-256.
 - **Wizard UI kit** (`web/wizard-tokens.css`, `web/wizard-ui.css`, `web/boot.js`, `web/wizard-sheet.js`, `web/standalone*.css`) from humanitylabs-org/wizard-os, GPL-3.0-only, unmodified; see `appearance-provenance.json` and `LICENSE-GPL-3.0-kit`.

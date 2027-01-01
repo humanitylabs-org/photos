@@ -5,7 +5,7 @@ name: Photos
 type: view
 category: app
 tags: [photos]
-version: 0.5.4
+version: 0.6.0
 summary: Your own Google Photos on your Wizard (Immich). Import from Google Takeout, group faces, clean up, back up your phone.
 personal_data: reads your photos   # holds the owner's personal data (wizard-os spec/WIZARD_MD.md "Personal data"); a label only
 icon: icon.png
@@ -41,7 +41,7 @@ switches:
 
 # Photos
 
-[Immich](https://immich.app), the open-source Google Photos replacement, set up and run on your Wizard. Unmodified and pinned to Immich v3.4.1.
+[Immich](https://immich.app), the open-source Google Photos replacement, set up and run on your Wizard. Unmodified and pinned to Immich v4.0.1.
 
 - **Leave Google Photos.** Ask Google Takeout for Google Photos only (.zip, 50 GB parts), put the parts in **Files › Photos › Import**, tap **Import now**. Dates, places, descriptions and albums come across ([immich-go](https://github.com/simulot/immich-go)); running it again never makes duplicates.
 - **Faces and search.** Immich groups faces by itself and lets you search by what is in a photo ("beach at sunset"), by person, place or date.

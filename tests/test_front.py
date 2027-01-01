@@ -32,6 +32,11 @@ class Front(unittest.TestCase):
         r = subprocess.run([sys.executable, str(ROOT / "mcp" / "inline.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
 
+    def test_immich_can_open_inside_the_wizard_page(self):
+        # Immich v4 sends frame-blocking headers unless told not to; the Wizard page frames it from another port.
+        compose = (ROOT / "runtipi" / "docker-compose.yml").read_text()
+        self.assertIn('IMMICH_HELMET_FILE: "false"', compose)
+
     def test_routing_leaves_immich_paths_to_immich(self):
         p = self.m._page_path
         self.assertTrue(p("/photos/"))
